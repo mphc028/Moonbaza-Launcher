@@ -1,0 +1,5 @@
+build/
+versions/
+launcher.ini
+*.o
+_backup_drive_src/

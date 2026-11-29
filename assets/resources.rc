@@ -1,0 +1,15 @@
+// Embedded into MoonbazaLauncher.exe by build.bat (windres).
+// Art from moonbaza.com, downscaled to native pixel size.
+1           ICON    "icon.ico"
+
+FONT_NORMAL RCDATA  "Normal.ttf"
+IMG_LOGO    RCDATA  "logo.png"
+IMG_LOGO_SM RCDATA  "logo_small.png"
+IMG_BG      RCDATA  "background.png"
+IMG_ENEMY1  RCDATA  "enemy1.png"
+IMG_ENEMY2  RCDATA  "enemy2.png"
+IMG_CAPS1   RCDATA  "capsule1.png"
+IMG_CAPS2   RCDATA  "capsule2.png"
+IMG_ICON    RCDATA  "icon16.png"
+IMG_BTN     RCDATA  "buttonNormal.png"
+IMG_BTN_HI  RCDATA  "buttonHighlighted.png"
